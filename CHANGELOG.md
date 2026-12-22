@@ -1,5 +1,10 @@
 # Release Notes for Palette
 
+## 5.3.2 - 2026-12-22
+
+### Changed
+- Updated front-end dependencies
+
 ## 5.3.1 - 2026-10-21
 
 ### Changed
